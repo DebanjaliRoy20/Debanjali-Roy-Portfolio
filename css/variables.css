@@ -1,0 +1,20 @@
+:root {
+  --color-background: #F8F5EF;
+  --color-primary: #2B2522;
+  --color-accent: #B85C38;
+  --color-secondary: #D8B49A;
+  --color-muted: #7A706A;
+  --color-blue: #133458;
+  --color-orange: #EC6530;
+  --color-dark-surface: #2C2C2C;
+
+  --font-heading: "Montserrat", sans-serif;
+  --font-body: "Open Sans", sans-serif;
+
+  --container-width: 1200px;
+
+  --space-section: clamp(4rem, 9vw, 8rem);
+
+  --radius-small: 8px;
+  --radius-medium: 14px;
+}
